@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Lena · Arabic (default). Same keys in values-en/strings_lena.xml -->
+<resources>
+
+    <!-- PortfolioScreen.kt -->
+    <string name="portfolio_brand_identity_project_1">مشروع هوية بصرية 1</string>
+    <string name="portfolio_brand_identity_project_2">مشروع هوية بصرية 2</string>
+    <string name="portfolio_brand_identity_project_3">مشروع هوية بصرية 3</string>
+    <string name="portfolio_portfolio">معرض الأعمال</string>
+    <string name="portfolio_add">+ إضافة</string>
+    <string name="portfolio_show_best_projects_so">اعرض أفضل مشاريعك حتى تتمكن الجهات من تقييم خبرتك.</string>
+    <string name="portfolio_add_new_work">إضافة عمل جديد</string>
+    <string name="portfolio_project_name">اسم المشروع</string>
+    <string name="portfolio_enter_project_name">اكتب اسم المشروع</string>
+    <string name="portfolio_add_2">إضافة</string>
+    <string name="portfolio_cancel">إلغاء</string>
+
+    <!-- BookingScreen.kt -->
+    <string name="booking_app_chat">محادثة داخل التطبيق</string>
+    <string name="booking_phone_call">مكالمة هاتفية</string>
+    <string name="booking_email">البريد الإلكتروني</string>
+    <string name="booking_service_request_details">تفاصيل طلب الخدمة</string>
+    <string name="booking_service_provider">مقدم الخدمة</string>
+    <string name="booking_what_do_need">ما الذي تحتاجه؟</string>
+    <string name="booking_describe_request_result_want">اشرح تفاصيل طلبك والنتيجة المطلوبة...</string>
+    <string name="booking_preferred_delivery_date">موعد التسليم المفضل</string>
+    <string name="booking_choose_date">اختيار التاريخ</string>
+    <string name="booking_contact_method">طريقة التواصل</string>
+    <string name="booking_amount_only_transferred_provider">لن يتم تحويل المبلغ لمقدم الخدمة إلا بعد تأكيد إتمام الطلب.</string>
+    <string name="booking_continue_payment">متابعة إلى الدفع</string>
+
+    <!-- CheckoutScreen.kt -->
+    <string name="checkout_mada_card">بطاقة مدى</string>
+    <string name="checkout_credit_card">بطاقة ائتمانية</string>
+    <string name="checkout_bank_transfer">تحويل بنكي</string>
+    <string name="checkout_review_pay">مراجعة ودفع</string>
+    <string name="checkout_selected_service">الخدمة المختارة</string>
+    <string name="checkout_payment_method">طريقة الدفع</string>
+    <string name="checkout_change">تغيير</string>
+    <string name="checkout_mada">مدى</string>
+    <string name="checkout_bank">بنك</string>
+    <string name="checkout_ending_4242">تنتهي بـ 4242</string>
+    <string name="checkout_selected_payment_method">طريقة الدفع المختارة</string>
+    <string name="checkout_selected">مختارة</string>
+    <string name="checkout_payment_summary">ملخص الدفع</string>
+    <string name="checkout_service_price">سعر الخدمة</string>
+    <string name="checkout_platform_fee">رسوم المنصة</string>
+    <string name="checkout_vat">ضريبة القيمة المضافة</string>
+    <string name="checkout_total">الإجمالي</string>
+    <string name="checkout_sar">%1$s ر.س</string>
+    <string name="checkout_payment_model_bizconnect_holds">في نموذج الدفع، يحتفظ BizConnect بالمبلغ حتى اكتمال الخدمة.</string>
+    <string name="checkout_pay_confirm_order">دفع وتأكيد الطلب</string>
+    <string name="checkout_choose_payment_method">اختيار طريقة الدفع</string>
+    <string name="checkout_close">إغلاق</string>
+
+    <!-- ProviderDetailsScreen.kt -->
+    <string name="provider_details_hour">ساعة</string>
+    <string name="provider_details_test_verification">توثيق تجريبي</string>
+    <string name="provider_details_reviews">%1$s (%2$s تقييمًا)</string>
+    <string name="provider_details_years">%1$s+ سنوات</string>
+    <string name="provider_details_experience">الخبرة</string>
+    <string name="provider_details_orders_completed">إكمال الطلبات</string>
+    <string name="provider_details_response_time">سرعة الرد</string>
+    <string name="provider_details_service_provider">مقدم الخدمة</string>
+    <string name="provider_details_about_provider">عن مقدم الخدمة</string>
+    <string name="provider_details_basic_package">الباقة الأساسية</string>
+    <string name="provider_details_delivery_days">تسليم خلال %1$s أيام</string>
+    <string name="provider_details_sar">%1$s ر.س</string>
+    <string name="provider_details_reviews_2">التقييمات</string>
+    <string name="provider_details_view_all">عرض الكل</string>
+    <string name="provider_details_book_service_now">احجز الخدمة الآن</string>
+
+    <!-- SeekerHomeScreen.kt -->
+    <string name="seeker_home_design">التصميم</string>
+    <string name="seeker_home_tech">التقنية</string>
+    <string name="seeker_home_photography">التصوير</string>
+    <string name="seeker_home_marketing">التسويق</string>
+    <string name="seeker_home_welcome">مرحبًا بك</string>
+    <string name="seeker_home_mohammed_alotaibi">محمد العتيبي</string>
+    <string name="seeker_home_notifications">الإشعارات</string>
+    <string name="seeker_home_trusted_services_demand">خدمات موثوقة عند الطلب</string>
+    <string name="seeker_home_find_right_professional_get">ابحث عن المحترف المناسب وأنجز ما تحتاجه</string>
+    <string name="seeker_home_explore_service_providers">استكشف مقدمي الخدمات</string>
+    <string name="seeker_home_search">البحث</string>
+    <string name="seeker_home_search_service_or_provider">ابحث عن خدمة أو مقدم خدمة</string>
+    <string name="seeker_home_what_do_need">ماذا تحتاج؟</string>
+    <string name="seeker_home_recommended_service_providers">مقدمو خدمات موصى بهم</string>
+    <string name="seeker_home_view_all">عرض الكل</string>
+
+    <!-- ServiceProvidersScreen.kt -->
+    <string name="service_providers_service_providers">مقدمو الخدمات</string>
+    <string name="service_providers_choose_trusted_professional_request">اختر محترفًا موثوقًا لإنجاز طلبك</string>
+    <string name="service_providers_search_service_or_skill">ابحث عن خدمة أو مهارة</string>
+    <string name="service_providers_search">البحث</string>
+    <string name="service_providers_filter">الفلترة</string>
+    <string name="service_providers_try_again">إعادة المحاولة</string>
+    <string name="service_providers_no_providers_match_search">لا يوجد مزودون مطابقون لبحثك.</string>
+    <string name="service_providers_filter_services">فلترة الخدمات</string>
+    <string name="service_providers_close">إغلاق</string>
+
+    <!-- ServiceProvidersViewModel.kt -->
+    <string name="service_providers_all">الكل</string>
+    <string name="service_providers_something_went_wrong">حدث خطأ</string>
+
+    <!-- ChangePasswordScreen.kt -->
+    <string name="change_password_change_password">تغيير كلمة المرور</string>
+    <string name="change_password_protect_account">حماية حسابك</string>
+    <string name="change_password_use_strong_password_at">استخدم كلمة مرور قوية لا تقل عن 8 أحرف وتحتوي على رقم ورمز.</string>
+    <string name="change_password_current_password">كلمة المرور الحالية</string>
+    <string name="change_password_enter_current_password">أدخل كلمة المرور الحالية</string>
+    <string name="change_password_new_password">كلمة المرور الجديدة</string>
+    <string name="change_password_at_least_8_characters">8 أحرف على الأقل</string>
+    <string name="change_password_confirm_new_password">تأكيد كلمة المرور الجديدة</string>
+    <string name="change_password_enter_password">أعد إدخال كلمة المرور</string>
+    <string name="change_password_8_characters_or_more">✓  8 أحرف أو أكثر</string>
+    <string name="change_password_number_symbol">✓  رقم ورمز خاص</string>
+    <string name="change_password_passwords_don_match">كلمتا المرور غير متطابقتين</string>
+    <string name="change_password_new_password_verified">تم التحقق من كلمة المرور الجديدة</string>
+    <string name="change_password_save_new_password">حفظ كلمة المرور الجديدة</string>
+<string name="change_password_saved_successfully">تم تغيير كلمة المرور بنجاح</string>
+<string name="change_password_invalid_current">كلمة المرور الحالية غير صحيحة</string>
+<string name="provider_details_not_found">مقدم الخدمة غير موجود</string>
+<string name="provider_details_no_package">لا توجد باقات متاحة حاليًا</string>
+<string name="provider_details_no_reviews">لا توجد تقييمات حتى الآن</string>
+<string name="checkout_demo_payment">الدفع تجريبي، ولن يتم خصم أي مبلغ حقيقي.</string>
+<string name="checkout_order_error">تعذر حفظ الطلب، يرجى المحاولة مرة أخرى.</string>
+</resources>

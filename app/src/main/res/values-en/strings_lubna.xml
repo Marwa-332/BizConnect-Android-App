@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Lubna · English. Same keys in values/strings_lubna.xml -->
+<resources>
+
+    <!-- ApplicationSubmittedScreen.kt -->
+    <string name="application_submitted_application_was_sent_successfully">Your application was sent successfully</string>
+    <string name="application_submitted_application_reached_notify_as">Your application reached %1$s. We\'ll notify you as soon as its status changes.</string>
+    <string name="application_submitted_application_no">Application no. #%1$s</string>
+    <string name="application_submitted_status">Status</string>
+    <string name="application_submitted_track_my_applications">Track my applications</string>
+    <string name="application_submitted_back_home">Back to home</string>
+
+    <!-- ApplicationsScreen.kt -->
+    <string name="applications_all">All</string>
+    <string name="applications_under_review">Under review</string>
+    <string name="applications_completed">Completed</string>
+    <string name="applications_my_applications">My applications</string>
+    <string name="applications_track_status_opportunities_applied">Track the status of the opportunities you applied for</string>
+    <string name="applications_no_applications_yet">No applications yet</string>
+    <string name="applications_apply_opportunity_that_fits">Apply for an opportunity that fits your skills and follow its status here.</string>
+    <string name="applications_no_applications_status">No applications with this status</string>
+    <string name="applications_try_choosing_another_status">Try choosing another status above.</string>
+    <string name="applications_last_update">Last update: %1$s</string>
+
+    <!-- ApplyScreen.kt -->
+    <string name="apply_apply_opportunity">Apply for the opportunity</string>
+    <string name="apply_already_applied_opportunity_new">You already applied for this opportunity; the new application replaces the old one.</string>
+    <string name="apply_cover_letter">Cover letter</string>
+    <string name="apply_introduce_yourself_explain_why">Introduce yourself and explain why you\'re a good fit for this opportunity…</string>
+    <string name="apply_write_message_at_least">Write a message of at least %1$s characters</string>
+    <string name="apply_price_offer_sar">Your price offer (SAR)</string>
+    <string name="apply_enter_amount_greater_than">Enter an amount greater than zero</string>
+    <string name="apply_opportunity_budget">Opportunity budget: %1$s</string>
+    <string name="apply_portfolio">Portfolio</string>
+    <string name="apply_edit">Edit</string>
+    <string name="apply_i_confirm_information_correct">I confirm the information is correct and I\'m ready to start within the stated time.</string>
+    <string name="apply_send_application">Send application</string>
+    <string name="apply_expected_delivery_time">Expected delivery time</string>
+    <string name="apply_days">%1$s days</string>
+    <string name="apply_days_2">%1$s days</string>
+
+    <!-- MatchResultScreen.kt -->
+    <string name="match_result_great_opportunity">A great opportunity for you</string>
+    <string name="match_result_skills_experience_match_most">Your skills and experience match most of this opportunity\'s requirements.</string>
+    <string name="match_result_good_opportunity">A good opportunity for you</string>
+    <string name="match_result_skills_match_large_part">Your skills match a large part of this opportunity\'s requirements.</string>
+    <string name="match_result_opportunity_that_needs_some">An opportunity that needs some growth</string>
+    <string name="match_result_review_requirements_before_applying">Review the requirements before applying to improve your chances.</string>
+    <string name="match_result_match">Your match</string>
+    <string name="match_result_tip_stronger_application">Tip for a stronger application</string>
+    <string name="match_result_mention_experience_message_attach">Mention your experience in %1$s in your message, and attach your closest work to this opportunity to improve your chances.</string>
+    <string name="match_result_continue_apply">Continue to apply</string>
+    <string name="match_result_match_percentage">Match percentage</string>
+    <string name="match_result_remote">Remote</string>
+    <string name="match_result_hybrid">Hybrid</string>
+    <string name="match_result_dammam">Dammam</string>
+    <string name="match_result_required_skills">Required skills</string>
+    <string name="match_result_experience_level">Experience level</string>
+    <string name="match_result_location_work_mode">Location and work mode</string>
+    <string name="match_result_matches">Matches</string>
+    <string name="match_result_far_from_city">Far from your city</string>
+    <string name="match_result_preferred_budget">Preferred budget</string>
+    <string name="match_result_within_preferences">Within your preferences</string>
+    <string name="match_result_close_preferences">Close to your preferences</string>
+    <string name="match_result_below_preferences">Below your preferences</string>
+    <string name="match_result_full_match">Full match</string>
+    <string name="match_result_excellent_match">Excellent match</string>
+    <string name="match_result_good_match">Good match</string>
+    <string name="match_result_partial_match">Partial match</string>
+
+    <!-- ProviderApplicationsState.kt -->
+    <string name="provider_applications_today">Today</string>
+    <string name="provider_applications_application_sent">Application sent</string>
+    <string name="provider_applications_application_reached_now_under">Your application reached %1$s and is now under review.</string>
+    <string name="provider_applications_now">Now</string>
+
+    <!-- ProviderProfileScreen.kt -->
+    <string name="provider_profile_sami_alharbi">Sami Alharbi</string>
+    <string name="provider_profile_brand_identity_designer">Brand identity designer</string>
+    <string name="provider_profile_dammam_saudi_arabia">Dammam, Saudi Arabia</string>
+    <string name="provider_profile_my_profile">My profile</string>
+    <string name="provider_profile_edit">Edit</string>
+    <string name="provider_profile_profile_completion">Profile completion</string>
+    <string name="provider_profile_add_photo_short_bio">Add a photo and a short bio to get better opportunities.</string>
+    <string name="provider_profile_edit_profile">Edit profile</string>
+    <string name="provider_profile_my_skills_preferences">My skills and preferences</string>
+    <string name="provider_profile_portfolio">Portfolio</string>
+    <string name="provider_profile_change_password">Change password</string>
+    <string name="provider_profile_log_out">Log out</string>
+    <string name="provider_profile_log_out_2">Log out?</string>
+    <string name="provider_profile_will_logged_out_account">You will be logged out of your account on this device.</string>
+    <string name="provider_profile_cancel">Cancel</string>
+    <string name="provider_profile_projects">Projects</string>
+    <string name="provider_profile_rating">Rating</string>
+    <string name="provider_profile_applications">Applications</string>
+
+    <!-- SavedOpportunitiesScreen.kt -->
+    <string name="saved_opportunities_saved_opportunities">Saved opportunities</string>
+    <string name="saved_opportunities_come_back_apply_at">Come back and apply at the right time</string>
+    <string name="saved_opportunities_opportunity_removed_from_saved">Opportunity removed from saved</string>
+    <string name="saved_opportunities_undo">Undo</string>
+    <string name="saved_opportunities_no_saved_opportunities">No saved opportunities</string>
+    <string name="saved_opportunities_tap_bookmark_any_opportunity">Tap the bookmark on any opportunity to come back to it later.</string>
+
+    <!-- NotificationsScreen.kt -->
+    <string name="notifications_notifications">Notifications</string>
+    <string name="notifications_mark_all_as_read">Mark all as read</string>
+    <string name="notifications_no_notifications">No notifications</string>
+    <string name="notifications_updates_about_applications_new">Updates about your applications and new matching opportunities will appear here.</string>
+    <!-- Added: shown when submit() is refused (opportunity no longer active) -->
+    <string name="apply_submit_failed">Couldn\'t send your application. The opportunity may be paused or closed now.</string>
+    <string name="provider_profile_my_reviews">My reviews</string>
+</resources>

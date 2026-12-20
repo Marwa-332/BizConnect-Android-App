@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Lena · English. Same keys in values/strings_lena.xml -->
+<resources>
+
+    <!-- PortfolioScreen.kt -->
+    <string name="portfolio_brand_identity_project_1">Brand identity project 1</string>
+    <string name="portfolio_brand_identity_project_2">Brand identity project 2</string>
+    <string name="portfolio_brand_identity_project_3">Brand identity project 3</string>
+    <string name="portfolio_portfolio">Portfolio</string>
+    <string name="portfolio_add">+ Add</string>
+    <string name="portfolio_show_best_projects_so">Show your best projects so organizations can judge your experience.</string>
+    <string name="portfolio_add_new_work">Add a new work</string>
+    <string name="portfolio_project_name">Project name</string>
+    <string name="portfolio_enter_project_name">Enter the project name</string>
+    <string name="portfolio_add_2">Add</string>
+    <string name="portfolio_cancel">Cancel</string>
+
+    <!-- BookingScreen.kt -->
+    <string name="booking_app_chat">In-app chat</string>
+    <string name="booking_phone_call">Phone call</string>
+    <string name="booking_email">Email</string>
+    <string name="booking_service_request_details">Service request details</string>
+    <string name="booking_service_provider">Service provider</string>
+    <string name="booking_what_do_need">What do you need?</string>
+    <string name="booking_describe_request_result_want">Describe your request and the result you want...</string>
+    <string name="booking_preferred_delivery_date">Preferred delivery date</string>
+    <string name="booking_choose_date">Choose a date</string>
+    <string name="booking_contact_method">Contact method</string>
+    <string name="booking_amount_only_transferred_provider">The amount is only transferred to the provider after the order is confirmed as complete.</string>
+    <string name="booking_continue_payment">Continue to payment</string>
+
+    <!-- CheckoutScreen.kt -->
+    <string name="checkout_mada_card">Mada card</string>
+    <string name="checkout_credit_card">Credit card</string>
+    <string name="checkout_bank_transfer">Bank transfer</string>
+    <string name="checkout_review_pay">Review and pay</string>
+    <string name="checkout_selected_service">Selected service</string>
+    <string name="checkout_payment_method">Payment method</string>
+    <string name="checkout_change">Change</string>
+    <string name="checkout_mada">mada</string>
+    <string name="checkout_bank">Bank</string>
+    <string name="checkout_ending_4242">Ending in 4242</string>
+    <string name="checkout_selected_payment_method">Selected payment method</string>
+    <string name="checkout_selected">Selected</string>
+    <string name="checkout_payment_summary">Payment summary</string>
+    <string name="checkout_service_price">Service price</string>
+    <string name="checkout_platform_fee">Platform fee</string>
+    <string name="checkout_vat">VAT</string>
+    <string name="checkout_total">Total</string>
+    <string name="checkout_sar">SAR %1$s</string>
+    <string name="checkout_payment_model_bizconnect_holds">With this payment model, BizConnect holds the amount until the service is complete.</string>
+    <string name="checkout_pay_confirm_order">Pay and confirm order</string>
+    <string name="checkout_choose_payment_method">Choose a payment method</string>
+    <string name="checkout_close">Close</string>
+
+    <!-- ProviderDetailsScreen.kt -->
+    <string name="provider_details_hour">hour</string>
+    <string name="provider_details_test_verification">Test verification</string>
+    <string name="provider_details_reviews">%1$s (%2$s reviews)</string>
+    <string name="provider_details_years">%1$s+ years</string>
+    <string name="provider_details_experience">Experience</string>
+    <string name="provider_details_orders_completed">Orders completed</string>
+    <string name="provider_details_response_time">Response time</string>
+    <string name="provider_details_service_provider">Service provider</string>
+    <string name="provider_details_about_provider">About the provider</string>
+    <string name="provider_details_basic_package">Basic package</string>
+    <string name="provider_details_delivery_days">Delivery in %1$s days</string>
+    <string name="provider_details_sar">SAR %1$s</string>
+    <string name="provider_details_reviews_2">Reviews</string>
+    <string name="provider_details_view_all">View all</string>
+    <string name="provider_details_book_service_now">Book the service now</string>
+
+    <!-- SeekerHomeScreen.kt -->
+    <string name="seeker_home_design">Design</string>
+    <string name="seeker_home_tech">Tech</string>
+    <string name="seeker_home_photography">Photography</string>
+    <string name="seeker_home_marketing">Marketing</string>
+    <string name="seeker_home_welcome">Welcome</string>
+    <string name="seeker_home_mohammed_alotaibi">Mohammed Alotaibi</string>
+    <string name="seeker_home_notifications">Notifications</string>
+    <string name="seeker_home_trusted_services_demand">Trusted services on demand</string>
+    <string name="seeker_home_find_right_professional_get">Find the right professional and get it done</string>
+    <string name="seeker_home_explore_service_providers">Explore service providers</string>
+    <string name="seeker_home_search">Search</string>
+    <string name="seeker_home_search_service_or_provider">Search for a service or provider</string>
+    <string name="seeker_home_what_do_need">What do you need?</string>
+    <string name="seeker_home_recommended_service_providers">Recommended service providers</string>
+    <string name="seeker_home_view_all">View all</string>
+
+    <!-- ServiceProvidersScreen.kt -->
+    <string name="service_providers_service_providers">Service providers</string>
+    <string name="service_providers_choose_trusted_professional_request">Choose a trusted professional for your request</string>
+    <string name="service_providers_search_service_or_skill">Search for a service or skill</string>
+    <string name="service_providers_search">Search</string>
+    <string name="service_providers_filter">Filter</string>
+    <string name="service_providers_try_again">Try again</string>
+    <string name="service_providers_no_providers_match_search">No providers match your search.</string>
+    <string name="service_providers_filter_services">Filter services</string>
+    <string name="service_providers_close">Close</string>
+
+    <!-- ServiceProvidersViewModel.kt -->
+    <string name="service_providers_all">All</string>
+    <string name="service_providers_something_went_wrong">Something went wrong</string>
+
+    <!-- ChangePasswordScreen.kt -->
+    <string name="change_password_change_password">Change password</string>
+    <string name="change_password_protect_account">Protect your account</string>
+    <string name="change_password_use_strong_password_at">Use a strong password of at least 8 characters with a number and a symbol.</string>
+    <string name="change_password_current_password">Current password</string>
+    <string name="change_password_enter_current_password">Enter your current password</string>
+    <string name="change_password_new_password">New password</string>
+    <string name="change_password_at_least_8_characters">At least 8 characters</string>
+    <string name="change_password_confirm_new_password">Confirm new password</string>
+    <string name="change_password_enter_password">Re-enter the password</string>
+    <string name="change_password_8_characters_or_more">✓  8 characters or more</string>
+    <string name="change_password_number_symbol">✓  A number and a symbol</string>
+    <string name="change_password_passwords_don_match">Passwords don\'t match</string>
+    <string name="change_password_new_password_verified">New password verified</string>
+    <string name="change_password_save_new_password">Save new password</string>
+<string name="change_password_saved_successfully">Password changed successfully</string>
+<string name="change_password_invalid_current">Current password is incorrect</string>
+<string name="provider_details_not_found">Service provider not found</string>
+<string name="provider_details_no_package">No packages currently available</string>
+<string name="provider_details_no_reviews">No reviews yet</string>
+<string name="checkout_demo_payment">This is a demo payment. No real money will be charged.</string>
+<string name="checkout_order_error">Unable to save the order. Please try again.</string>
+</resources>

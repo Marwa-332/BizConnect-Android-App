@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Marwa · Arabic (default). Same keys in values-en/strings_marwa.xml -->
+<resources>
+
+    <!-- AuthCommon.kt -->
+    <string name="auth_common_provider">مقدم خدمة</string>
+    <string name="auth_common_seeker">طالب خدمة</string>
+    <string name="auth_common_company">شركة</string>
+    <string name="auth_common_back">رجوع</string>
+    <string name="auth_common_hide">إخفاء</string>
+    <string name="auth_common_show">إظهار</string>
+
+    <!-- ForgotPasswordScreen.kt -->
+    <string name="forgot_password_reset_password">استعادة كلمة المرور</string>
+    <string name="forgot_password_enter_valid_email_address">اكتب بريدًا إلكترونيًا صحيحًا</string>
+    <string name="forgot_password_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="forgot_password_enter_email_send_secure">أدخل بريدك وسنرسل لك رابطًا آمنًا لاستعادة حسابك.</string>
+    <string name="forgot_password_email">البريد الإلكتروني</string>
+    <string name="forgot_password_send_reset_link">إرسال رابط الاستعادة</string>
+    <string name="forgot_password_check_inbox">تفقّد بريدك</string>
+    <string name="forgot_password_sent_reset_link">أرسلنا رابط الاستعادة إلى</string>
+    <string name="forgot_password_if_doesn_arrive_check">إذا ما وصلك، شيّك على الرسائل غير المرغوبة.</string>
+    <string name="forgot_password_back_log">العودة لتسجيل الدخول</string>
+    <string name="forgot_password_resend">إعادة الإرسال بعد %1$s ثانية</string>
+    <string name="forgot_password_resend_link">إعادة إرسال الرابط</string>
+    <string name="forgot_password_use_different_email">تغيير البريد الإلكتروني</string>
+
+    <!-- LoginScreen.kt -->
+    <string name="login_welcome_back">مرحبًا بعودتك</string>
+    <string name="login_log_follow_opportunities_requests">سجّل الدخول لمتابعة فرصك وطلباتك.</string>
+    <string name="login_email">البريد الإلكتروني</string>
+    <string name="login_enter_valid_email_address">اكتب بريدًا إلكترونيًا صحيحًا</string>
+    <string name="login_password">كلمة المرور</string>
+    <string name="login_enter_password">اكتب كلمة المرور</string>
+    <string name="login_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="login_log">تسجيل الدخول</string>
+    <string name="login_don_have_account">"ليس لديك حساب؟ "</string>
+    <string name="login_sign_up">إنشاء حساب</string>
+    <string name="login_quick_preview_access">الدخول السريع للمعاينة</string>
+
+    <!-- OnboardingScreen.kt -->
+    <string name="onboarding_skills_deserve">مهاراتك تستحق</string>
+    <string name="onboarding_right_opportunity">الفرصة المناسبة</string>
+    <string name="onboarding_connect_local_opportunities_projects">نربطك بفرص ومشاريع محلية تناسب خبراتك واهتماماتك، دون بحث طويل.</string>
+    <string name="onboarding_new_opportunity">"فرصة جديدة "</string>
+    <string name="onboarding_match">"توافق "</string>
+    <string name="onboarding_find">اعثر على</string>
+    <string name="onboarding_right_expert">الخبير المناسب</string>
+    <string name="onboarding_browse_nearby_service_providers">تصفّح مقدمي الخدمة القريبين منك، وقارن أعمالهم وتقييماتهم، ثم أرسل طلبك مباشرة.</string>
+    <string name="onboarding_rating">"تقييم "</string>
+    <string name="onboarding_away">"على بعد "</string>
+    <string name="onboarding_2_km">2 كم</string>
+    <string name="onboarding_post_opportunity">انشر فرصتك</string>
+    <string name="onboarding_receive_offers">واستقبل العروض</string>
+    <string name="onboarding_companies_post_opportunities_receive">للشركات: انشر فرصك واستقبل عروض مقدمي الخدمة المناسبين في مكان واحد.</string>
+    <string name="onboarding_new_offer">"عرض جديد "</string>
+    <string name="onboarding_reply_within">"رد خلال "</string>
+    <string name="onboarding_2_hours">ساعتين</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_get_started">ابدأ الآن</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_already_have_account">"لديك حساب؟ "</string>
+    <string name="onboarding_log">تسجيل الدخول</string>
+
+    <!-- SignUpScreen.kt -->
+    <string name="sign_up_create_account">أنشئ حسابك</string>
+    <string name="sign_up_few_simple_steps_opportunities">خطوات بسيطة تفصلك عن فرص تناسبك.</string>
+    <string name="sign_up_full_name">الاسم الكامل</string>
+    <string name="sign_up_enter_full_name">اكتب اسمك الكامل</string>
+    <string name="sign_up_enter_full_name_2">اكتب اسمك الكامل (حرفان على الأقل)</string>
+    <string name="sign_up_email">البريد الإلكتروني</string>
+    <string name="sign_up_enter_valid_email_address">اكتب بريدًا إلكترونيًا صحيحًا</string>
+    <string name="sign_up_password">كلمة المرور</string>
+    <string name="sign_up_at_least_8_characters">8 أحرف على الأقل</string>
+    <string name="sign_up_password_must_at_least">كلمة المرور لازم تكون 8 أحرف على الأقل</string>
+    <string name="sign_up_i_agree_terms_use">أوافق على شروط الاستخدام وسياسة الخصوصية.</string>
+    <string name="sign_up_accept_terms_continue">لازم توافق على الشروط للمتابعة</string>
+    <string name="sign_up_create_account_2">إنشاء الحساب</string>
+    <string name="sign_up_already_have_account">"لديك حساب؟ "</string>
+    <string name="sign_up_log">تسجيل الدخول</string>
+    <string name="sign_up_weak">ضعيفة</string>
+    <string name="sign_up_fair">متوسطة</string>
+    <string name="sign_up_strong">قوية</string>
+
+    <!-- SplashScreen.kt -->
+    <string name="splash_nearest_opportunity_starts_here">فرصتك الأقرب تبدأ من هنا</string>
+
+    <!-- Added for the database connection and accessibility -->
+    <string name="login_wrong_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="sign_up_email_already_used">هذا البريد مسجل من قبل</string>
+    <string name="onboarding_hero_description">رسم توضيحي لربط الأشخاص بالفرص</string>
+    <string name="forgot_password_email_not_found">ما لقينا حساب بهذا البريد الإلكتروني</string>
+    <string name="login_account_types_title">اضغط على نوع الحساب لتتعرف عليه</string>
+    <string name="login_info_provider">مقدم الخدمة: اعرض مهاراتك وأعمالك، وتصفح الفرص المناسبة لك وقدّم عليها.</string>
+    <string name="login_info_seeker">طالب الخدمة: ابحث عن مقدمي الخدمات، واطلب الخدمة وتابع طلباتك.</string>
+    <string name="login_info_company">الشركة: انشر فرصك، واستقبل المتقدمين وراجع ملفاتهم.</string>
+    <string name="forgot_password_link_opens_in">يفتح رابط الاستعادة بعد %1$s ثوانٍ</string>
+    <string name="forgot_password_new_password_title">اختر كلمة مرور جديدة</string>
+    <string name="forgot_password_new_password_for">للحساب %1$s</string>
+    <string name="forgot_password_new_password">كلمة المرور الجديدة</string>
+    <string name="forgot_password_confirm_password">تأكيد كلمة المرور</string>
+    <string name="forgot_password_min_8">8 أحرف على الأقل</string>
+    <string name="forgot_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="forgot_password_save_failed">ما قدرنا نغيّر كلمة المرور، حاول مرة ثانية</string>
+    <string name="forgot_password_save">حفظ كلمة المرور</string>
+    <string name="forgot_password_changed">تم تغيير كلمة المرور</string>
+    <string name="forgot_password_login_with_new">سجّل دخولك بكلمة المرور الجديدة.</string>
+</resources>

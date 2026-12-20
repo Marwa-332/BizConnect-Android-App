@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Maha · Arabic (default). Same keys in values-en/strings_maha.xml -->
+<resources>
+    <string name="reviews_rejected">يتطلب التقييم طلبًا مكتملًا لم يتم تقييمه سابقًا.</string>
+
+    <!-- MyOrdersScreen.kt -->
+    <string name="my_orders_my_applications">طلباتي</string>
+    <string name="my_orders_follow_services_booked_their">تابع الخدمات التي حجزتها وحالة الدفع</string>
+    <string name="my_orders_no_orders_here">لا توجد طلبات هنا.</string>
+    <string name="my_orders_service_provider">مقدم الخدمة</string>
+    <string name="my_orders_payment">الدفع:</string>
+    <string name="my_orders_paid">مكتمل</string>
+    <string name="my_orders_unpaid">غير مدفوع</string>
+    <string name="my_orders_sar">%1$s ر.س</string>
+    <string name="my_orders_order_details">تفاصيل الطلب</string>
+
+    <!-- OrderDetailsScreen.kt -->
+    <string name="order_details_order_details">تفاصيل الطلب</string>
+    <string name="order_details_service_provider">مقدم الخدمة</string>
+    <string name="order_details_order">طلب #%1$s</string>
+    <string name="order_details_order_amount">قيمة الطلب</string>
+    <string name="order_details_sar">%1$s ر.س</string>
+    <string name="order_details_delivery_date">موعد التسليم</string>
+    <string name="order_details_order_status">حالة الطلب</string>
+    <string name="order_details_order_received">تم استلام الطلب</string>
+    <string name="order_details_service_request_was_registered">تم تسجيل طلب الخدمة</string>
+    <string name="order_details_payment_confirmed">تم تأكيد الدفع</string>
+    <string name="order_details_waiting_payment">بانتظار الدفع</string>
+    <string name="order_details_paid_successfully">تم الدفع بنجاح</string>
+    <string name="order_details_payment_not_confirmed">لم يتم تأكيد الدفع</string>
+    <string name="order_details_progress">قيد التنفيذ</string>
+    <string name="order_details_provider_has_started_working">بدأ مقدم الخدمة تنفيذ طلبك</string>
+    <string name="order_details_waiting_start">بانتظار بدء التنفيذ</string>
+    <string name="order_details_delivery_review">التسليم والمراجعة</string>
+    <string name="order_details_expected">الموعد المتوقع: %1$s</string>
+    <string name="order_details_message_provider">مراسلة مقدم الخدمة</string>
+    <string name="order_details_rate_after_delivery">التقييم بعد التسليم</string>
+    <string name="order_details_can_rate_service_after">يمكنك تقييم الخدمة بعد تسليم الطلب.</string>
+    <string name="order_details_messaging_will_available_next">خاصية المراسلة ستتوفر في المرحلة القادمة.</string>
+    <string name="order_details_ok">حسنًا</string>
+    <string name="order_details_done">تم</string>
+
+    <!-- RequestConfirmedScreen.kt -->
+    <string name="request_confirmed_payment_done_order_confirmed">تم الدفع وتأكيد الطلب</string>
+    <string name="request_confirmed_order_details_were_sent">تم إرسال تفاصيل طلبك إلى %1$s. يمكنك متابعة التنفيذ من صفحة طلباتي.</string>
+    <string name="request_confirmed_transaction_no_pay_2048">رقم الطلب #%1$s</string>
+    <string name="request_confirmed_amount_paid">المبلغ المدفوع</string>
+    <string name="request_confirmed_sar">%1$s ر.س</string>
+    <string name="request_confirmed_order_status">حالة الطلب</string>
+    <string name="request_confirmed_waiting_start">بانتظار بدء التنفيذ</string>
+    <string name="request_confirmed_track_my_applications">متابعة طلباتي</string>
+    <string name="request_confirmed_back_home">العودة للرئيسية</string>
+
+    <!-- ReviewsScreen.kt -->
+    <string name="reviews_ratings_reviews">التقييمات والمراجعات</string>
+    <string name="reviews_verified_reviews">%1$s تقييمًا موثقًا</string>
+    <string name="reviews_add_review">أضف تقييمك</string>
+    <string name="reviews_stars">%1$s نجوم</string>
+    <string name="reviews_write_about_experience_provider">اكتب تجربتك مع مقدم الخدمة...</string>
+    <string name="reviews_post_review">نشر التقييم</string>
+    <string name="reviews_text">أنت</string>
+    <string name="reviews_now">الآن</string>
+    <string name="reviews_customer_reviews">آراء العملاء</string>
+
+    <!-- SavedProvidersScreen.kt -->
+    <string name="saved_providers_saved_service_providers">مقدمو الخدمة المحفوظون</string>
+    <string name="saved_providers_no_saved_service_providers">لا يوجد مقدمو خدمة محفوظون.</string>
+
+    <!-- SeekerProfileScreen.kt -->
+    <string name="seeker_profile_mohammed_alotaibi">محمد العتيبي</string>
+    <string name="seeker_profile_dammam_saudi_arabia">الدمام، السعودية</string>
+    <string name="seeker_profile_service_seeker_account">حساب طالب الخدمة</string>
+    <string name="seeker_profile_edit">تعديل</string>
+    <string name="seeker_profile_personal_account">الحساب الشخصي</string>
+    <string name="seeker_profile_individual_account">حساب فردي</string>
+    <string name="seeker_profile_my_applications">طلباتي</string>
+    <string name="seeker_profile_saved_service_providers">مقدمو الخدمة المحفوظون</string>
+    <string name="seeker_profile_payment_methods">طرق الدفع</string>
+    <string name="seeker_profile_addresses">العناوين</string>
+    <string name="seeker_profile_change_password">تغيير كلمة المرور</string>
+    <string name="seeker_profile_log_out">تسجيل الخروج</string>
+    <string name="seeker_profile_edit_profile">تعديل الملف الشخصي</string>
+    <string name="seeker_profile_name">الاسم</string>
+    <string name="seeker_profile_city">المدينة</string>
+    <string name="seeker_profile_save">حفظ</string>
+    <string name="seeker_profile_cancel">إلغاء</string>
+    <string name="seeker_profile_no_saved_payment_methods">لا توجد طرق دفع محفوظة.</string>
+    <string name="seeker_profile_close">إغلاق</string>
+    <string name="reviews_no_reviews_yet">ما وصلك أي تقييم للحين.</string>
+</resources>

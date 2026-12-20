@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Rania · Arabic (default). Same keys in values-en/strings_rania.xml -->
+<resources>
+
+    <!-- AccountTypeScreen.kt -->
+    <string name="account_type_choose_account_type">اختر نوع حسابك</string>
+    <string name="account_type_choose_experience_that_fits">اختر التجربة التي تناسب احتياجك.</string>
+    <string name="account_type_service_provider">مقدم خدمة</string>
+    <string name="account_type_i_m_looking_projects">أبحث عن مشاريع وفرص تناسب مهاراتي</string>
+    <string name="account_type_individual_looking_service">فرد يبحث عن خدمة</string>
+    <string name="account_type_i_want_find_professional">أريد العثور على محترف وحجز خدمته</string>
+    <string name="account_type_company_or_organization">شركة أو منظمة</string>
+    <string name="account_type_i_post_opportunities_look">أنشر الفرص وأبحث عن المواهب المناسبة</string>
+
+    <!-- ExploreScreen.kt -->
+    <string name="explore_all">الكل</string>
+    <string name="explore_explore_opportunities">استكشاف الفرص</string>
+    <string name="explore_hand_picked_opportunities_that">فرص مختارة تناسب خبراتك</string>
+    <string name="explore_opportunity_title_or_organization">مسمى الفرصة أو الجهة</string>
+    <string name="explore_filters">الفلاتر</string>
+    <string name="explore_opportunities_available">%1$s فرص متاحة</string>
+    <string name="explore_newest_first">الأحدث أولًا</string>
+
+    <!-- FiltersScreen.kt -->
+    <string name="filters_design">التصميم</string>
+    <string name="filters_dammam">الدمام</string>
+    <string name="filters_search_filter">البحث والتصفية</string>
+    <string name="filters_opportunity_field">مجال الفرصة</string>
+    <string name="filters_work_mode">طريقة العمل</string>
+    <string name="filters_city">المدينة</string>
+    <string name="filters_budget_sar">الميزانية: %1$s - %2$s ر.س</string>
+    <string name="filters_match_percentage">نسبة التوافق</string>
+    <string name="filters_filters_will_saved_viewmodel">سيتم حفظ الفلاتر في ViewModel وإرجاعها لشاشة الاستكشاف.</string>
+    <string name="filters_show_results">عرض النتائج</string>
+    <string name="filters_reset">إعادة تعيين</string>
+
+    <!-- OpportunityDetailsScreen.kt -->
+    <string name="opportunity_details_opportunity_details">تفاصيل الفرصة</string>
+    <string name="opportunity_details_save">حفظ</string>
+    <string name="opportunity_details_short_term_project">مشروع مؤقت</string>
+    <string name="opportunity_details_about_opportunity">عن الفرصة</string>
+    <string name="opportunity_details_tasks_requirements">المهام والمتطلبات</string>
+    <string name="opportunity_details_required_skills">المهارات المطلوبة</string>
+    <string name="opportunity_details_apply_opportunity">التقديم على الفرصة</string>
+
+    <!-- ProviderHomeScreen.kt -->
+    <string name="provider_home_good_morning">صباح الخير</string>
+    <string name="provider_home_sami_alharbi">سامي الحربي</string>
+    <string name="provider_home_notifications">الإشعارات</string>
+    <string name="provider_home_profile_80_complete" formatted="false">ملفك مكتمل بنسبة 80%</string>
+    <string name="provider_home_complete_profile_reach_more">أكمل ملفك لتظهر لجهات أكثر</string>
+    <string name="provider_home_complete_profile">إكمال الملف</string>
+    <string name="provider_home_search_opportunity_or_organization">ابحث عن فرصة أو جهة</string>
+    <string name="provider_home_recommended">فرص موصى بها لك</string>
+    <string name="provider_home_view_all">عرض الكل</string>
+
+    <!-- ProviderSetupScreen.kt -->
+    <string name="provider_setup_dammam">الدمام</string>
+    <string name="provider_setup_set_up_profile">إعداد ملفك</string>
+    <string name="provider_setup_tell_us_about_yourself">عرّفنا بنفسك</string>
+    <string name="provider_setup_information_helps_us_suggest">هذه المعلومات تساعدنا في اقتراح فرص أدق.</string>
+    <string name="provider_setup_job_title">المسمى المهني</string>
+    <string name="provider_setup_e_g_graphic_designer">مثال: مصمم جرافيك</string>
+    <string name="provider_setup_city">المدينة</string>
+    <string name="provider_setup_short_bio">نبذة قصيرة</string>
+    <string name="provider_setup_write_about_experience_what">اكتب عن خبرتك وما الذي يميزك…</string>
+    <string name="provider_setup_continue">متابعة</string>
+
+    <!-- SkillsScreen.kt -->
+    <string name="skills_graphic_design">التصميم الجرافيكي</string>
+    <string name="skills_ui_ux_design">تصميم UI/UX</string>
+    <string name="skills_skills_interests">مهاراتك واهتماماتك</string>
+    <string name="skills_which_skills_do_master">ما المهارات التي تتقنها؟</string>
+    <string name="skills_choose_3_or_more">اختر 3 مهارات أو أكثر لنخصص الفرص المناسبة لك.</string>
+    <string name="skills_can_change_skills_interests">يمكنك تعديل مهاراتك واهتماماتك لاحقًا من الملف الشخصي.</string>
+    <string name="skills_explore_opportunities">استكشاف الفرص</string>
+    <string name="provider_setup_khobar">الخبر</string>
+    <string name="provider_setup_dhahran">الظهران</string>
+    <string name="provider_setup_riyadh">الرياض</string>
+    <string name="provider_setup_jeddah">جدة</string>
+    <string name="provider_setup_makkah">مكة المكرمة</string>
+    <string name="provider_setup_title_required">أدخل المسمى المهني</string>
+    <string name="provider_setup_save_error">تعذر حفظ البيانات، حاول مرة أخرى.</string>
+    <string name="skills_web_development">تطوير الويب</string>
+    <string name="skills_app_development">تطوير التطبيقات</string>
+    <string name="skills_project_management">إدارة المشاريع</string>
+    <string name="skills_digital_marketing">التسويق الرقمي</string>
+    <string name="skills_content_writing">كتابة المحتوى</string>
+    <string name="skills_data_analysis">تحليل البيانات</string>
+    <string name="skills_visual_identity">الهوية البصرية</string>
+    <string name="skills_video_photography">المونتاج والتصوير</string>
+    <string name="skills_operation_error">تعذر تحميل المهارات أو حفظها.</string>
+    <string name="provider_home_profile_completion">ملفك مكتمل بنسبة %1$d%%</string>
+    <string name="provider_home_profile_completed">ملفك الشخصي مكتمل</string>
+    <string name="provider_home_no_opportunities">لا توجد فرص متاحة حاليًا.</string>
+    <string name="provider_home_save_opportunity">حفظ الفرصة</string>
+    <string name="provider_home_remove_saved">إزالة الفرصة من المحفوظات</string>
+    <string name="provider_home_match">توافق %1$d%%</string>
+    <string name="provider_home_save_error">تعذر تحديث المحفوظات.</string>
+    <string name="explore_no_results">لا توجد فرص مطابقة لبحثك.</string>
+    <string name="filters_remote">عن بُعد</string>
+    <string name="filters_onsite">حضوري</string>
+    <string name="filters_hybrid">هجين</string>
+    <string name="opportunity_details_unavailable">هذه الفرصة غير متاحة حاليًا.</string>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Lubna · Arabic (default). Same keys in values-en/strings_lubna.xml -->
+<resources>
+
+    <!-- ApplicationSubmittedScreen.kt -->
+    <string name="application_submitted_application_was_sent_successfully">تم إرسال طلبك بنجاح</string>
+    <string name="application_submitted_application_reached_notify_as">وصل طلبك إلى %1$s. سنرسل لك إشعارًا فور تحديث حالته.</string>
+    <string name="application_submitted_application_no">رقم الطلب #%1$s</string>
+    <string name="application_submitted_status">الحالة</string>
+    <string name="application_submitted_track_my_applications">متابعة طلباتي</string>
+    <string name="application_submitted_back_home">العودة للرئيسية</string>
+
+    <!-- ApplicationsScreen.kt -->
+    <string name="applications_all">الكل</string>
+    <string name="applications_under_review">قيد المراجعة</string>
+    <string name="applications_completed">مكتملة</string>
+    <string name="applications_my_applications">طلباتي</string>
+    <string name="applications_track_status_opportunities_applied">تابع حالة الفرص التي تقدمت لها</string>
+    <string name="applications_no_applications_yet">لا توجد طلبات بعد</string>
+    <string name="applications_apply_opportunity_that_fits">قدّم على فرصة تناسب مهاراتك وتابع حالتها من هنا.</string>
+    <string name="applications_no_applications_status">لا توجد طلبات بهذه الحالة</string>
+    <string name="applications_try_choosing_another_status">جرّب اختيار حالة أخرى من الأعلى.</string>
+    <string name="applications_last_update">آخر تحديث: %1$s</string>
+
+    <!-- ApplyScreen.kt -->
+    <string name="apply_apply_opportunity">التقديم على الفرصة</string>
+    <string name="apply_already_applied_opportunity_new">سبق وقدّمت على هذه الفرصة، والطلب الجديد يحل محل القديم.</string>
+    <string name="apply_cover_letter">رسالة التقديم</string>
+    <string name="apply_introduce_yourself_explain_why">عرّف بنفسك واشرح لماذا أنت مناسب لهذه الفرصة…</string>
+    <string name="apply_write_message_at_least">اكتب رسالة لا تقل عن %1$s حرفًا</string>
+    <string name="apply_price_offer_sar">عرضك المالي (ر.س)</string>
+    <string name="apply_enter_amount_greater_than">أدخل مبلغًا أكبر من صفر</string>
+    <string name="apply_opportunity_budget">ميزانية الفرصة: %1$s</string>
+    <string name="apply_portfolio">معرض الأعمال</string>
+    <string name="apply_edit">تعديل</string>
+    <string name="apply_i_confirm_information_correct">أؤكد صحة المعلومات واستعدادي للبدء خلال المدة المحددة.</string>
+    <string name="apply_send_application">إرسال الطلب</string>
+    <string name="apply_expected_delivery_time">المدة المتوقعة للتنفيذ</string>
+    <string name="apply_days">%1$s أيام</string>
+    <string name="apply_days_2">%1$s يومًا</string>
+
+    <!-- MatchResultScreen.kt -->
+    <string name="match_result_great_opportunity">فرصة مناسبة جدًا لك</string>
+    <string name="match_result_skills_experience_match_most">تتطابق مهاراتك وخبرتك مع معظم متطلبات هذه الفرصة.</string>
+    <string name="match_result_good_opportunity">فرصة مناسبة لك</string>
+    <string name="match_result_skills_match_large_part">تتطابق مهاراتك مع جزء كبير من متطلبات هذه الفرصة.</string>
+    <string name="match_result_opportunity_that_needs_some">فرصة تحتاج بعض التطوير</string>
+    <string name="match_result_review_requirements_before_applying">راجع المتطلبات قبل التقديم لترفع فرص قبولك.</string>
+    <string name="match_result_match">مدى توافقك</string>
+    <string name="match_result_tip_stronger_application">نصيحة لطلب أقوى</string>
+    <string name="match_result_mention_experience_message_attach">اذكر في رسالتك خبرتك في %1$s، وأرفق أقرب أعمالك لهذه الفرصة لترفع فرص قبولك.</string>
+    <string name="match_result_continue_apply">متابعة للتقديم</string>
+    <string name="match_result_match_percentage">نسبة التوافق</string>
+    <string name="match_result_remote">عن بُعد</string>
+    <string name="match_result_hybrid">هجين</string>
+    <string name="match_result_dammam">الدمام</string>
+    <string name="match_result_required_skills">المهارات المطلوبة</string>
+    <string name="match_result_experience_level">مستوى الخبرة</string>
+    <string name="match_result_location_work_mode">الموقع وطريقة العمل</string>
+    <string name="match_result_matches">متوافق</string>
+    <string name="match_result_far_from_city">بعيد عن مدينتك</string>
+    <string name="match_result_preferred_budget">الميزانية المفضلة</string>
+    <string name="match_result_within_preferences">ضمن تفضيلاتك</string>
+    <string name="match_result_close_preferences">قريبة من تفضيلاتك</string>
+    <string name="match_result_below_preferences">أقل من تفضيلاتك</string>
+    <string name="match_result_full_match">توافق كامل</string>
+    <string name="match_result_excellent_match">توافق ممتاز</string>
+    <string name="match_result_good_match">توافق جيد</string>
+    <string name="match_result_partial_match">توافق جزئي</string>
+
+    <!-- ProviderApplicationsState.kt -->
+    <string name="provider_applications_today">اليوم</string>
+    <string name="provider_applications_application_sent">تم إرسال طلبك</string>
+    <string name="provider_applications_application_reached_now_under">وصل طلبك إلى %1$s وهو الآن قيد المراجعة.</string>
+    <string name="provider_applications_now">الآن</string>
+
+    <!-- ProviderProfileScreen.kt -->
+    <string name="provider_profile_sami_alharbi">سامي الحربي</string>
+    <string name="provider_profile_brand_identity_designer">مصمم هويات بصرية</string>
+    <string name="provider_profile_dammam_saudi_arabia">الدمام، السعودية</string>
+    <string name="provider_profile_my_profile">ملفي الشخصي</string>
+    <string name="provider_profile_edit">تعديل</string>
+    <string name="provider_profile_profile_completion">اكتمال الملف</string>
+    <string name="provider_profile_add_photo_short_bio">أضف صورة شخصية ونبذة لتظهر لك فرص أنسب.</string>
+    <string name="provider_profile_edit_profile">تعديل الملف الشخصي</string>
+    <string name="provider_profile_my_skills_preferences">مهاراتي وتفضيلاتي</string>
+    <string name="provider_profile_portfolio">معرض الأعمال</string>
+    <string name="provider_profile_change_password">تغيير كلمة المرور</string>
+    <string name="provider_profile_log_out">تسجيل الخروج</string>
+    <string name="provider_profile_log_out_2">تسجيل الخروج؟</string>
+    <string name="provider_profile_will_logged_out_account">سيتم تسجيل خروجك من الحساب على هذا الجهاز.</string>
+    <string name="provider_profile_cancel">إلغاء</string>
+    <string name="provider_profile_projects">مشاريع</string>
+    <string name="provider_profile_rating">التقييم</string>
+    <string name="provider_profile_applications">طلبات</string>
+
+    <!-- SavedOpportunitiesScreen.kt -->
+    <string name="saved_opportunities_saved_opportunities">الفرص المحفوظة</string>
+    <string name="saved_opportunities_come_back_apply_at">عد إليها وقدّم في الوقت المناسب</string>
+    <string name="saved_opportunities_opportunity_removed_from_saved">أُزيلت الفرصة من المحفوظة</string>
+    <string name="saved_opportunities_undo">تراجع</string>
+    <string name="saved_opportunities_no_saved_opportunities">لا توجد فرص محفوظة</string>
+    <string name="saved_opportunities_tap_bookmark_any_opportunity">اضغط على علامة الحفظ في أي فرصة لترجع لها لاحقًا.</string>
+
+    <!-- NotificationsScreen.kt -->
+    <string name="notifications_notifications">الإشعارات</string>
+    <string name="notifications_mark_all_as_read">تحديد الكل كمقروء</string>
+    <string name="notifications_no_notifications">لا توجد إشعارات</string>
+    <string name="notifications_updates_about_applications_new">ستظهر هنا تحديثات طلباتك والفرص الجديدة المناسبة لك.</string>
+    <!-- Added: shown when submit() is refused (opportunity no longer active) -->
+    <string name="apply_submit_failed">تعذّر إرسال الطلب. قد تكون الفرصة موقوفة أو مغلقة الآن.</string>
+    <string name="provider_profile_my_reviews">تقييماتي ومن قيّمني</string>
+</resources>

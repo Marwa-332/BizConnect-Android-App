@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Rania · English. Same keys in values/strings_rania.xml -->
+<resources>
+
+    <!-- AccountTypeScreen.kt -->
+    <string name="account_type_choose_account_type">Choose your account type</string>
+    <string name="account_type_choose_experience_that_fits">Choose the experience that fits your needs.</string>
+    <string name="account_type_service_provider">Service provider</string>
+    <string name="account_type_i_m_looking_projects">I\'m looking for projects and opportunities that match my skills</string>
+    <string name="account_type_individual_looking_service">Individual looking for a service</string>
+    <string name="account_type_i_want_find_professional">I want to find a professional and book their service</string>
+    <string name="account_type_company_or_organization">Company or organization</string>
+    <string name="account_type_i_post_opportunities_look">I post opportunities and look for the right talent</string>
+
+    <!-- ExploreScreen.kt -->
+    <string name="explore_all">All</string>
+    <string name="explore_explore_opportunities">Explore opportunities</string>
+    <string name="explore_hand_picked_opportunities_that">Hand-picked opportunities that fit your experience</string>
+    <string name="explore_opportunity_title_or_organization">Opportunity title or organization</string>
+    <string name="explore_filters">Filters</string>
+    <string name="explore_opportunities_available">%1$s opportunities available</string>
+    <string name="explore_newest_first">Newest first</string>
+
+    <!-- FiltersScreen.kt -->
+    <string name="filters_design">Design</string>
+    <string name="filters_dammam">Dammam</string>
+    <string name="filters_search_filter">Search and filter</string>
+    <string name="filters_opportunity_field">Opportunity field</string>
+    <string name="filters_work_mode">Work mode</string>
+    <string name="filters_city">City</string>
+    <string name="filters_budget_sar">Budget: SAR %1$s - %2$s</string>
+    <string name="filters_match_percentage">Match percentage</string>
+    <string name="filters_filters_will_saved_viewmodel">Filters will be saved in the ViewModel and sent back to the Explore screen.</string>
+    <string name="filters_show_results">Show results</string>
+    <string name="filters_reset">Reset</string>
+
+    <!-- OpportunityDetailsScreen.kt -->
+    <string name="opportunity_details_opportunity_details">Opportunity details</string>
+    <string name="opportunity_details_save">Save</string>
+    <string name="opportunity_details_short_term_project">Short-term project</string>
+    <string name="opportunity_details_about_opportunity">About the opportunity</string>
+    <string name="opportunity_details_tasks_requirements">Tasks and requirements</string>
+    <string name="opportunity_details_required_skills">Required skills</string>
+    <string name="opportunity_details_apply_opportunity">Apply for the opportunity</string>
+
+    <!-- ProviderHomeScreen.kt -->
+    <string name="provider_home_good_morning">Good morning</string>
+    <string name="provider_home_sami_alharbi">Sami Alharbi</string>
+    <string name="provider_home_notifications">Notifications</string>
+    <string name="provider_home_profile_80_complete" formatted="false">Your profile is 80% complete</string>
+    <string name="provider_home_complete_profile_reach_more">Complete your profile to reach more organizations</string>
+    <string name="provider_home_complete_profile">Complete profile</string>
+    <string name="provider_home_search_opportunity_or_organization">Search for an opportunity or organization</string>
+    <string name="provider_home_recommended">Recommended for you</string>
+    <string name="provider_home_view_all">View all</string>
+
+    <!-- ProviderSetupScreen.kt -->
+    <string name="provider_setup_dammam">Dammam</string>
+    <string name="provider_setup_set_up_profile">Set up your profile</string>
+    <string name="provider_setup_tell_us_about_yourself">Tell us about yourself</string>
+    <string name="provider_setup_information_helps_us_suggest">This information helps us suggest more accurate opportunities.</string>
+    <string name="provider_setup_job_title">Job title</string>
+    <string name="provider_setup_e_g_graphic_designer">e.g. Graphic designer</string>
+    <string name="provider_setup_city">City</string>
+    <string name="provider_setup_short_bio">Short bio</string>
+    <string name="provider_setup_write_about_experience_what">Write about your experience and what makes you stand out…</string>
+    <string name="provider_setup_continue">Continue</string>
+
+    <!-- SkillsScreen.kt -->
+    <string name="skills_graphic_design">Graphic design</string>
+    <string name="skills_ui_ux_design">UI/UX design</string>
+    <string name="skills_skills_interests">Your skills and interests</string>
+    <string name="skills_which_skills_do_master">Which skills do you master?</string>
+    <string name="skills_choose_3_or_more">Choose 3 or more skills so we can tailor opportunities for you.</string>
+    <string name="skills_can_change_skills_interests">You can change your skills and interests later from your profile.</string>
+    <string name="skills_explore_opportunities">Explore opportunities</string>
+    <string name="provider_setup_khobar">Khobar</string>
+    <string name="provider_setup_dhahran">Dhahran</string>
+    <string name="provider_setup_riyadh">Riyadh</string>
+    <string name="provider_setup_jeddah">Jeddah</string>
+    <string name="provider_setup_makkah">Makkah</string>
+    <string name="provider_setup_title_required">Enter your professional title</string>
+    <string name="provider_setup_save_error">Unable to save. Please try again.</string>
+    <string name="skills_web_development">Web Development</string>
+    <string name="skills_app_development">App Development</string>
+    <string name="skills_project_management">Project Management</string>
+    <string name="skills_digital_marketing">Digital Marketing</string>
+    <string name="skills_content_writing">Content Writing</string>
+    <string name="skills_data_analysis">Data Analysis</string>
+    <string name="skills_visual_identity">Visual Identity</string>
+    <string name="skills_video_photography">Video Editing and Photography</string>
+    <string name="skills_operation_error">Unable to load or save skills.</string>
+    <string name="provider_home_profile_completion">Your profile is %1$d%% complete</string>
+    <string name="provider_home_profile_completed">Your profile is complete</string>
+    <string name="provider_home_no_opportunities">No opportunities available.</string>
+    <string name="provider_home_save_opportunity">Save opportunity</string>
+    <string name="provider_home_remove_saved">Remove saved opportunity</string>
+    <string name="provider_home_match">%1$d%% match</string>
+    <string name="provider_home_save_error">Unable to update saved opportunities.</string>
+    <string name="explore_no_results">No matching opportunities found.</string>
+    <string name="filters_remote">Remote</string>
+    <string name="filters_onsite">On-site</string>
+    <string name="filters_hybrid">Hybrid</string>
+    <string name="opportunity_details_unavailable">This opportunity is currently unavailable.</string>
+</resources>

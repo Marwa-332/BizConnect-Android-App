@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared texts (components, navigation, labels) · Owner: Almaha Alwadie. English: values-en/strings_common.xml -->
+<resources>
+    <string name="common_back">رجوع</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_unsave">إزالة من المحفوظة</string>
+    <string name="common_change_language">تغيير اللغة</string>
+    <string name="common_match_percent">توافق %1$d%%</string>
+    <string name="common_starts_from">يبدأ من</string>
+    <string name="common_price_sar">%1$s ر.س</string>
+
+    <string name="ribbon_provider">مسار مقدم الخدمة</string>
+    <string name="ribbon_provider_step">الفرص والتقديم</string>
+    <string name="ribbon_seeker">مسار طالب الخدمة</string>
+    <string name="ribbon_seeker_step">البحث والحجز والطلبات</string>
+    <string name="ribbon_company">مسار الشركة والمنظمة</string>
+    <string name="ribbon_company_step">إدارة الفرص والمتقدمين</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_explore">استكشاف</string>
+    <string name="tab_my_requests">طلباتي</string>
+    <string name="tab_saved">المحفوظة</string>
+    <string name="tab_account">حسابي</string>
+    <string name="tab_services">الخدمات</string>
+    <string name="tab_opportunities">الفرص</string>
+    <string name="tab_candidates">المرشحون</string>
+    <string name="tab_company_profile">ملف الشركة</string>
+
+    <string name="status_under_review">قيد المراجعة</string>
+    <string name="status_interview">مقابلة</string>
+    <string name="status_accepted">مقبول</string>
+    <string name="status_rejected">مرفوض</string>
+
+    <string name="order_received">تم الاستلام</string>
+    <string name="order_in_progress">قيد التنفيذ</string>
+    <string name="order_delivered">تم التسليم</string>
+    <string name="order_completed">مكتمل</string>
+    <string name="order_cancelled">ملغي</string>
+
+    <string name="work_mode_remote">عن بُعد</string>
+    <string name="work_mode_onsite">حضوري</string>
+    <string name="work_mode_hybrid">هجين</string>
+
+    <string name="category_all">الكل</string>
+    <string name="category_design">التصميم</string>
+    <string name="category_tech">التقنية</string>
+    <string name="category_marketing">التسويق</string>
+    <string name="category_photography">التصوير</string>
+    <string name="category_business">الأعمال</string>
+
+    <string name="skill_graphic_design">التصميم الجرافيكي</string>
+    <string name="skill_ui_ux">تصميم UI/UX</string>
+    <string name="skill_photography">التصوير</string>
+    <string name="skill_digital_marketing">التسويق الرقمي</string>
+    <string name="skill_content_writing">كتابة المحتوى</string>
+    <string name="skill_web_development">تطوير الويب</string>
+    <string name="skill_project_management">إدارة المشاريع</string>
+    <string name="skill_data_analysis">تحليل البيانات</string>
+    <string name="skill_accounting">المحاسبة</string>
+    <string name="skill_customer_service">خدمة العملاء</string>
+
+    <string name="city_dammam">الدمام</string>
+    <string name="city_riyadh">الرياض</string>
+    <string name="city_jeddah">جدة</string>
+    <string name="city_khobar">الخبر</string>
+</resources>

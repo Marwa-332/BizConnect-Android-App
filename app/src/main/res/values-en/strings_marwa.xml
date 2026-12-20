@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen texts · Owner: Marwa · English. Same keys in values/strings_marwa.xml -->
+<resources>
+
+    <!-- AuthCommon.kt -->
+    <string name="auth_common_provider">Provider</string>
+    <string name="auth_common_seeker">Seeker</string>
+    <string name="auth_common_company">Company</string>
+    <string name="auth_common_back">Back</string>
+    <string name="auth_common_hide">Hide</string>
+    <string name="auth_common_show">Show</string>
+
+    <!-- ForgotPasswordScreen.kt -->
+    <string name="forgot_password_reset_password">Reset password</string>
+    <string name="forgot_password_enter_valid_email_address">Enter a valid email address</string>
+    <string name="forgot_password_forgot_password">Forgot your password?</string>
+    <string name="forgot_password_enter_email_send_secure">Enter your email and we\'ll send you a secure link to recover your account.</string>
+    <string name="forgot_password_email">Email</string>
+    <string name="forgot_password_send_reset_link">Send reset link</string>
+    <string name="forgot_password_check_inbox">Check your inbox</string>
+    <string name="forgot_password_sent_reset_link">We sent a reset link to</string>
+    <string name="forgot_password_if_doesn_arrive_check">If it doesn\'t arrive, check your spam folder.</string>
+    <string name="forgot_password_back_log">Back to log in</string>
+    <string name="forgot_password_resend">Resend in %1$s s</string>
+    <string name="forgot_password_resend_link">Resend link</string>
+    <string name="forgot_password_use_different_email">Use a different email</string>
+
+    <!-- LoginScreen.kt -->
+    <string name="login_welcome_back">Welcome back</string>
+    <string name="login_log_follow_opportunities_requests">Log in to follow your opportunities and requests.</string>
+    <string name="login_email">Email</string>
+    <string name="login_enter_valid_email_address">Enter a valid email address</string>
+    <string name="login_password">Password</string>
+    <string name="login_enter_password">Enter your password</string>
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_log">Log in</string>
+    <string name="login_don_have_account">"Don\'t have an account? "</string>
+    <string name="login_sign_up">Sign up</string>
+    <string name="login_quick_preview_access">Quick preview access</string>
+
+    <!-- OnboardingScreen.kt -->
+    <string name="onboarding_skills_deserve">Your skills deserve</string>
+    <string name="onboarding_right_opportunity">the right opportunity</string>
+    <string name="onboarding_connect_local_opportunities_projects">We connect you with local opportunities and projects that fit your experience and interests, without a long search.</string>
+    <string name="onboarding_new_opportunity">"New opportunity "</string>
+    <string name="onboarding_match">"Match "</string>
+    <string name="onboarding_find">Find</string>
+    <string name="onboarding_right_expert">the right expert</string>
+    <string name="onboarding_browse_nearby_service_providers">Browse nearby service providers, compare their work and ratings, then send your request directly.</string>
+    <string name="onboarding_rating">"Rating "</string>
+    <string name="onboarding_away">"Distance "</string>
+    <string name="onboarding_2_km">2 km</string>
+    <string name="onboarding_post_opportunity">Post your opportunity</string>
+    <string name="onboarding_receive_offers">and receive offers</string>
+    <string name="onboarding_companies_post_opportunities_receive">For companies: post your opportunities and receive offers from the right service providers in one place.</string>
+    <string name="onboarding_new_offer">"New offer "</string>
+    <string name="onboarding_reply_within">"Reply within "</string>
+    <string name="onboarding_2_hours">2 hours</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_already_have_account">"Already have an account? "</string>
+    <string name="onboarding_log">Log in</string>
+
+    <!-- SignUpScreen.kt -->
+    <string name="sign_up_create_account">Create your account</string>
+    <string name="sign_up_few_simple_steps_opportunities">A few simple steps to opportunities that fit you.</string>
+    <string name="sign_up_full_name">Full name</string>
+    <string name="sign_up_enter_full_name">Enter your full name</string>
+    <string name="sign_up_enter_full_name_2">Enter your full name (2+ characters)</string>
+    <string name="sign_up_email">Email</string>
+    <string name="sign_up_enter_valid_email_address">Enter a valid email address</string>
+    <string name="sign_up_password">Password</string>
+    <string name="sign_up_at_least_8_characters">At least 8 characters</string>
+    <string name="sign_up_password_must_at_least">Password must be at least 8 characters</string>
+    <string name="sign_up_i_agree_terms_use">I agree to the Terms of Use and Privacy Policy.</string>
+    <string name="sign_up_accept_terms_continue">Accept the terms to continue</string>
+    <string name="sign_up_create_account_2">Create account</string>
+    <string name="sign_up_already_have_account">"Already have an account? "</string>
+    <string name="sign_up_log">Log in</string>
+    <string name="sign_up_weak">Weak</string>
+    <string name="sign_up_fair">Fair</string>
+    <string name="sign_up_strong">Strong</string>
+
+    <!-- SplashScreen.kt -->
+    <string name="splash_nearest_opportunity_starts_here">Your nearest opportunity starts here</string>
+
+    <!-- Added for the database connection and accessibility -->
+    <string name="login_wrong_credentials">Wrong email or password</string>
+    <string name="sign_up_email_already_used">This email is already registered</string>
+    <string name="onboarding_hero_description">Illustration of people connected to opportunities</string>
+    <string name="forgot_password_email_not_found">No account found with this email</string>
+    <string name="login_account_types_title">Tap an account type to learn more</string>
+    <string name="login_info_provider">Service provider: showcase your skills and work, browse matching opportunities and apply.</string>
+    <string name="login_info_seeker">Service seeker: find providers, request a service and track your orders.</string>
+    <string name="login_info_company">Company: post opportunities, receive applicants and review their profiles.</string>
+    <string name="forgot_password_link_opens_in">The reset link opens in %1$s s</string>
+    <string name="forgot_password_new_password_title">Choose a new password</string>
+    <string name="forgot_password_new_password_for">For %1$s</string>
+    <string name="forgot_password_new_password">New password</string>
+    <string name="forgot_password_confirm_password">Confirm password</string>
+    <string name="forgot_password_min_8">At least 8 characters</string>
+    <string name="forgot_password_mismatch">Passwords don\'t match</string>
+    <string name="forgot_password_save_failed">Couldn\'t change the password. Try again.</string>
+    <string name="forgot_password_save">Save password</string>
+    <string name="forgot_password_changed">Password changed</string>
+    <string name="forgot_password_login_with_new">Log in with your new password.</string>
+</resources>
