@@ -1,6 +1,6 @@
 # BizConnect
 
-**CSC 402 — Mobile Application Programming · Group 02**
+**CSC 402 — Mobile Application Programming 
 
 BizConnect is an Android app (Kotlin + Jetpack Compose) that connects **service seekers** (small-business owners, founders, store owners), **local service providers** (designers, photographers, accountants, developers, couriers) and **companies** that post opportunities — in one place, with search, filters, portfolios, direct project requests, ratings and a map of nearby providers.
 
