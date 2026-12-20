@@ -79,21 +79,3 @@ Clean Architecture (UI → Domain ← Data) with MVVM and Unidirectional Data Fl
 | [`ai-use-log.md`](docs/ai-use-log.md) | AI Use Log (kept in sync with Part C of the PDF) |
 | [`database/`](docs/database/) | **Milestone 3-A:** ER diagram, schema / data dictionary, Room plan, submission PDF |
 
-## Team
-| # | Member | Student ID | Role |
-|---|---|---|---|
-| 1 | Almaha Alwadie | 2240002597 | Team Leader |
-| 2 | Maha Alharbi | 2240000763 | Member |
-| 3 | Haiat Bahawi | 2240001416 | Member |
-| 4 | Lubna Alamri | 2240007041 | Member |
-| 5 | Rania Alotaibi | 2240001545 | Member |
-| 6 | Marwa Almethen | 2240000811 | Member |
-| 7 | Lena Aldossary | 2240004067 | Member |
-
-## Milestone tags
-| Milestone | Tag |
-|---|---|
-| M2 Stage 1 — UI prototype | `milestone-2-stage-1` |
-| M2 Stage 2 — Architecture & documentation | `milestone-2-stage-2`, `milestone-2` |
-| M3-A — Database design | `milestone-3-stage-1` |
-| Final submission | `v1.0-final` |
